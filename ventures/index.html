@@ -21,35 +21,19 @@
       </nav>
     </header>
     <main class="inner-page">
-      <section class="section-intro narrow">
+      <section class="section-intro narrow simple-access-page">
         <p class="eyebrow">Ventures</p>
         <h1>Selective access to private market relationships.</h1>
-        <p>Spry Ventures operates with a narrow scope, discreet process, and a focus on qualified counterparties across late-stage private opportunities and secondary transactions.</p>
+        <p>Spry Ventures operates with a narrow scope and a discreet process across late-stage private opportunities and secondary transactions.</p>
       </section>
-      <section class="info-grid narrow two-up">
-        <article class="info-card">
-          <h2>Focus</h2>
-          <p>Late-stage private companies, secondaries, and highly selective relationship-driven deal flow.</p>
-        </article>
-        <article class="info-card">
-          <h2>Access</h2>
-          <p>Introductions, materials, and ongoing dialogue are limited to existing clients, counterparties, and invited relationships.</p>
-        </article>
-      </section>
-      <section class="gate-panel narrow" data-gate-root>
-        <div class="gate-shell">
-          <div class="gate-copy">
-            <p class="eyebrow">Client Access</p>
-            <h2>Restricted materials</h2>
-            <p>This is a front-end-only access point for approved clients and counterparties. It is intentionally minimal and does not represent a full backend portal.</p>
-          </div>
-          <form class="gate-form" data-gate-form novalidate>
-            <label for="ventures-password">Password</label>
-            <input id="ventures-password" name="password" type="password" autocomplete="current-password" placeholder="Enter access password" />
-            <button type="submit">Enter</button>
-            <p class="gate-message" data-gate-message aria-live="polite"></p>
-          </form>
-        </div>
+      <section class="access-inline narrow" data-gate-root>
+        <p class="eyebrow">Client Access</p>
+        <form class="gate-form gate-form-inline" data-gate-form novalidate>
+          <label class="visually-hidden" for="ventures-password">Password</label>
+          <input id="ventures-password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" />
+          <button type="submit">Enter</button>
+          <p class="gate-message" data-gate-message aria-live="polite"></p>
+        </form>
       </section>
     </main>
     <footer class="site-footer">

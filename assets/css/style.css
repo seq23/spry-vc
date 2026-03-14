@@ -405,3 +405,46 @@ main { flex: 1; }
     gap: 0.95rem 1.1rem;
   }
 }
+
+
+.simple-access-page {
+  margin-bottom: 1.35rem;
+}
+
+.simple-access-page p:last-child {
+  max-width: 760px;
+}
+
+.access-inline {
+  display: grid;
+  gap: 0.7rem;
+  padding-bottom: 1rem;
+}
+
+.gate-form-inline {
+  grid-template-columns: minmax(220px, 360px) 140px;
+  align-items: start;
+  gap: 0.85rem;
+  max-width: 520px;
+}
+
+.gate-form-inline input,
+.gate-form-inline button {
+  min-height: 52px;
+}
+
+.gate-form-inline .gate-message {
+  grid-column: 1 / -1;
+  margin-top: -0.15rem;
+}
+
+@media (max-width: 640px) {
+  .gate-form-inline {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .gate-form-inline button {
+    text-align: center;
+  }
+}
