@@ -91,8 +91,14 @@ h1, h2, h3, .brand {
 
 .topnav a,
 .footer-links a {
-  color: rgba(243,241,235,.72);
+  color: rgba(243,241,235,.8);
   transition: color 140ms ease;
+}
+
+.topnav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .topnav a:hover,
@@ -109,6 +115,7 @@ main { flex: 1; }
 .hero-home {
   position: relative;
   min-height: 100vh;
+  min-height: 100svh;
   background: #000;
   overflow: hidden;
 }
@@ -250,9 +257,9 @@ main { flex: 1; }
   border-top: 1px solid var(--line);
   padding: .55rem 1rem .7rem;
   background: #05070b;
-  font-size: 10px;
+  font-size: 13px;
   text-align: center;
-  color: rgba(243,241,235,.58);
+  color: rgba(243,241,235,.72);
 }
 
 .footer-links,
@@ -271,27 +278,90 @@ main { flex: 1; }
   gap: .75rem 1rem;
   flex-wrap: wrap;
   justify-content: center;
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .site-footer a {
-  color: rgba(243,241,235,.62);
+  color: rgba(243,241,235,.8);
+  display: inline-block;
+  padding: .75rem .35rem;
+  min-height: 44px;
   text-decoration: none;
 }
 
 .site-footer a:hover {
-  color: rgba(243,241,235,.85);
+  color: var(--text);
 }
 
 /* DISCLOSURE FOOTNOTE */
 
 .disclosure {
-  color: rgba(243,241,235,.40);
-  font-size: 9px;
-  opacity: .32;
-  max-width: 620px;
+  color: rgba(243,241,235,.72);
+  font-size: 12px;
+  max-width: 720px;
   margin: 2px auto 0;
-  line-height: 1.22;
+  line-height: 1.5;
+}
+
+.disclosure a {
+  display: inline;
+  padding: 0;
+  min-height: 0;
+  text-decoration: underline;
+}
+
+.tagline {
+  margin-top: 1rem;
+  max-width: 34rem;
+  color: var(--muted-strong);
+}
+
+.text-link {
+  color: var(--gold);
+  text-decoration: underline;
+}
+
+/* GATE FORM, LISTS */
+
+.gate-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  align-items: center;
+}
+
+.gate-form input,
+.gate-form button {
+  min-height: 44px;
+  padding: 0 1rem;
+  font: inherit;
+  font-size: 16px;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel-strong);
+}
+
+.gate-form input { flex: 1 1 14rem; max-width: 22rem; }
+
+.gate-form button {
+  cursor: pointer;
+  color: var(--bg);
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
+.gate-message { flex-basis: 100%; min-height: 1.5em; }
+
+.stack-list { display: grid; gap: .6rem; }
+
+.experiment-item { display: block; padding: .9rem 1rem; }
+
+.contact-line { color: var(--text); }
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
 }
 
 /* UTILITIES */
