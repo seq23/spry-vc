@@ -1,0 +1,15 @@
+{
+  "name": "spry-vc-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static site for spryvc.com (Cloudflare Pages). No build step.",
+  "scripts": {
+    "test": "npm run test:middleware && npm run test:site",
+    "test:middleware": "node tests/middleware.check.mjs",
+    "test:site": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  }
+}

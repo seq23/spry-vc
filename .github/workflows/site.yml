@@ -1,0 +1,33 @@
+# The customer walk for spryvc.com: a node check that internal files are never served, then the real
+# browser walk (phone and desktop widths) against the repo root through a Pages stand-in. No secrets,
+# no deploy: Cloudflare Pages builds the site on its own.
+name: site
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # One exact-pinned dev dependency (@playwright/test 1.62.1), no lockfile: install it fresh.
+      - run: npm install --no-audit --no-fund
+      - run: npm run test:middleware
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:site
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: site-test-results
+          path: test-results
