@@ -20,7 +20,7 @@ for (const vp of WIDTHS) {
         expect(overflow, "page scrolls sideways").toBeLessThanOrEqual(0);
         const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
         expect(canonical).toBe(SITE + p);
-        expect(await page.title()).toMatch(/Spry/);
+        expect(await page.title()).toMatch(/SPRY/);
         expect(await page.locator('meta[name="description"]').getAttribute("content")).toBeTruthy();
       });
 
