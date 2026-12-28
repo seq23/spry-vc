@@ -78,8 +78,25 @@ h1, h2, h3, .brand {
 }
 
 .brand {
-  font-size: 1.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  font-size: 1.55rem;
   color: var(--text);
+}
+
+.brand-mark {
+  width: 1.15em;
+  height: 1.15em;
+  color: var(--gold);
+  flex: none;
+}
+
+.brand-word {
+  letter-spacing: .3em;
+  margin-right: -.3em;
+  line-height: 1;
 }
 
 .topnav {
@@ -158,6 +175,8 @@ main { flex: 1; }
   max-width: 760px;
   font-size: clamp(3.8rem,8vw,6.9rem);
   line-height: .93;
+  letter-spacing: .16em;
+  margin-right: -.16em;
 }
 
 .city {
