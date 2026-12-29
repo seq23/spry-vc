@@ -151,10 +151,11 @@ test("labs links go to current homes, not expired or re-pointed domains", async 
   await page.goto("/labs/");
   const hrefs = await page.locator(".experiment-item").evaluateAll((as) => as.map((a) => a.href));
   expect(hrefs.length).toBeGreaterThan(0);
-  for (const bad of ["https://industryguides.com", "https://heygetonmylevel.com"]) {
+  for (const bad of ["https://industryguides.com", "https://heygetonmylevel.com", "https://spryexecutiveos.com"]) {
     expect(hrefs.some((h) => h.startsWith(bad)), bad).toBe(false);
   }
   expect(hrefs).toContain("https://theindustryguides.com/");
+  expect(hrefs).toContain("https://billionairehighperformancecoach.com/");
   expect(hrefs).toContain("https://levels.time-2-read.com/");
 });
 
